@@ -1,0 +1,47 @@
+/* Лабораторная №6. Страница с четырьмя типами кнопок. */
+.lab6-main { padding-bottom: 32px; }
+.lab6-title { padding-bottom: 18px; }
+.lab6-title h2 { max-width: 680px; font-size: clamp(27px,3.2vw,39px); margin-top: 6px; }
+.lab6-title p { color: #61766b; max-width: 720px; font-size: 14px; }
+.buttons-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+.button-demo { min-width: 0; padding: 19px; border: 1px solid #dae9dc; border-radius: 17px; background: linear-gradient(150deg,#fbfefa,#f6fbf6); display: flex; flex-direction: column; }
+.demo-heading { display: flex; align-items: start; gap: 11px; min-height: 82px; }
+.demo-index { flex: none; display: grid; place-items: center; width: 35px; height: 35px; font-size: 12px; font-weight: 800; border-radius: 10px; background: #e0f1e5; color: #257650; }
+.demo-heading h3 { margin: 1px 0 2px; font-size: 16px; letter-spacing: -.014em; line-height: 1.35; }
+.demo-heading p { margin: 0; font-size: 12px; line-height: 1.5; color: #6b8072; }
+.button-stage { flex: 1; min-height: 162px; padding: 12px; background: white; border: 1px dashed #d8e6db; border-radius: 12px; display: grid; place-items: center; overflow: hidden; }
+.lab-btn { border: 1px solid #b5d4bf; border-radius: 14px; background: #eaf6ee; color: #1c5b42; box-shadow: 0 6px 17px #22543b18; cursor: pointer; font-family: 'Segoe UI',Arial,sans-serif; transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease, background .15s ease; }
+.lab-btn:hover { background: #dff0e4; border-color: #64a77b; transform: translateY(-2px); box-shadow: 0 9px 18px #22543b27; }
+.lab-btn:focus-visible { outline: 3px solid #7cbf95; outline-offset: 4px; }
+.lab-btn:active { transform: translateY(1px); }
+.lab-btn-text { padding: 15px 25px; background: #24775b; border-color: #206d53; color: white; font-size: 15px; font-weight: 750; }
+.lab-btn-text:hover { background: #17664c; color: white; }
+.lab-btn-image { padding: 7px; background: #f1f8ed; }
+.lab-btn-image img { width: 218px; max-width: 100%; height: 87px; object-fit: cover; border-radius: 9px; display: block; }
+.lab-btn-combined { display: flex; flex-direction: column; align-items: center; gap: 7px; padding: 7px 10px 11px; background: white; }
+.lab-btn-combined img { width: 143px; height: 72px; display:block; object-fit: cover; border-radius: 8px; }
+.lab-btn-combined span { font-weight: 750; font-size: 14px; }
+.lab-btn-table { min-width: 205px; padding: 8px 13px 11px; background: #fff; border-color:#b9d3be; }
+.table-button-title { display: block; font-size: 13px; font-weight: 760; text-align: center; color: #375d47; }
+.table-rule { border: 0; height: 2px; background: #83b79a; margin: 7px 0 9px; }
+.seasons-table { width: 100%; border-collapse: separate; border-spacing: 4px; font-size: 12px; font-weight: 750; text-align: center; }
+.seasons-table td { border-radius: 7px; padding: 6px 9px; border: none; }
+.seasons-table .cell-spring { background: #d8f3cc; color: #316b34; }
+.seasons-table .cell-summer { background: #ffe49a; color: #77540c; }
+.seasons-table .cell-autumn { background: #ffd7b7; color: #974b23; }
+.seasons-table .cell-winter { background: #d5e8fa; color: #25547e; }
+.code-details { margin-top: 13px; }
+.code-details summary { color: #276c50; font-size: 12px; font-weight: 750; cursor: pointer; user-select: none; }
+.code-details summary:hover { text-decoration: underline; }
+.code-details pre { padding: 13px 11px; font-size: 11px; line-height: 1.5; margin: 9px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.code-details code { white-space: pre-wrap; overflow-wrap: anywhere; }
+.action-status { display: flex; align-items: center; gap: 10px; margin-top: 17px; padding: 14px 17px; border: 1px solid #cce2d0; border-radius: 12px; background: #edf8ef; color: #2c6448; font-size: 13px; font-weight: 650; }
+.status-dot { display: block; width: 9px; height: 9px; flex: none; border-radius: 50%; background: #56a474; }
+.action-status.is-activated { background: #e6f4fb; border-color: #c6dfe9; color: #315e78; }
+.action-status.is-activated .status-dot { background: #4195ba; }
+.lab6-note { padding-top: 13px; }
+.lab6-note h3 { font-size: 18px; }
+.lab6-note p { font-size: 13px; color: #64796d; }
+.lab6-checklist { padding-left: 20px; font-size: 13px; line-height: 1.7; }
+@media(max-width: 790px) { .buttons-grid { grid-template-columns: 1fr; } .demo-heading { min-height: 0; margin-bottom: 14px; } }
+@media(max-width: 660px) { .button-demo { padding: 14px; } .button-stage { min-height: 147px; } }

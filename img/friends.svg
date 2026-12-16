@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-label="Друзья">
+    <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e7f2f3"/><stop offset="1" stop-color="#cde3ce"/></linearGradient></defs>
+    <rect width="1120" height="430" rx="22" fill="url(#b)"/>
+    <circle cx="980" cy="92" r="46" fill="#f8cf76" opacity=".8"/>
+    <path d="M0 350 Q170 280 350 340 T720 340 T1120 325 V430 H0Z" fill="#bad7bc"/>
+    <path d="M0 380 Q130 338 360 383 T780 370 T1120 380 V430 H0Z" fill="#6488a1" opacity=".22"/>
+    <g opacity=".5" fill="white"><ellipse cx="146" cy="99" rx="62" ry="14"/><ellipse cx="218" cy="90" rx="42" ry="12"/></g>
+<ellipse cx="571" cy="352" rx="310" ry="38" fill="#6ca17b"/>
+<rect x="318" y="232" width="550" height="45" rx="22" fill="#8a674c"/>
+<rect x="366" y="274" width="30" height="96" fill="#8a674c"/>
+<rect x="783" y="274" width="30" height="96" fill="#8a674c"/>
+<circle cx="370" cy="159" r="43" fill="#efbe97"/>
+<path d="M300 278 Q302 201 370 201 Q438 201 440 278" fill="#ed9778"/>
+<circle cx="547" cy="159" r="43" fill="#efbe97"/>
+<path d="M477 278 Q479 201 547 201 Q615 201 617 278" fill="#7aa5cf"/>
+<circle cx="717" cy="159" r="43" fill="#efbe97"/>
+<path d="M647 278 Q649 201 717 201 Q785 201 787 278" fill="#ddc16d"/>
+</svg>

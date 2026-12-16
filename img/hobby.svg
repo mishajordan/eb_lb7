@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-label="Хобби">
+    <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#eaf3e6"/><stop offset="1" stop-color="#c2debb"/></linearGradient></defs>
+    <rect width="1120" height="430" rx="22" fill="url(#b)"/>
+    <circle cx="980" cy="92" r="46" fill="#f8cf76" opacity=".8"/>
+    <path d="M0 350 Q170 280 350 340 T720 340 T1120 325 V430 H0Z" fill="#bad7bc"/>
+    <path d="M0 380 Q130 338 360 383 T780 370 T1120 380 V430 H0Z" fill="#3c8863" opacity=".22"/>
+    <g opacity=".5" fill="white"><ellipse cx="146" cy="99" rx="62" ry="14"/><ellipse cx="218" cy="90" rx="42" ry="12"/></g>
+<path d="M405 275 H738 L703 385 H438Z" fill="#bd805c"/>
+<path d="M411 275 H732" stroke="#905d43" stroke-width="16" stroke-linecap="round"/>
+<path d="M573 279 V130" stroke="#417d51" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="512" cy="184" rx="66" ry="28" transform="rotate(-35 512 184)" fill="#66a66b"/>
+<ellipse cx="634" cy="208" rx="66" ry="28" transform="rotate(35 634 208)" fill="#66a66b"/>
+<ellipse cx="515" cy="240" rx="66" ry="28" transform="rotate(-36 515 240)" fill="#66a66b"/>
+<ellipse cx="627" cy="155" rx="66" ry="28" transform="rotate(36 627 155)" fill="#66a66b"/>
+<circle cx="572" cy="115" r="39" fill="#f6b96d"/>
+<circle cx="572" cy="115" r="20" fill="#82572f"/>
+</svg>

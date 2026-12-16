@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-label="Любимые животные">
+    <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#f7e9dd"/><stop offset="1" stop-color="#edddbd"/></linearGradient></defs>
+    <rect width="1120" height="430" rx="22" fill="url(#b)"/>
+    <circle cx="980" cy="92" r="46" fill="#f8cf76" opacity=".8"/>
+    <path d="M0 350 Q170 280 350 340 T720 340 T1120 325 V430 H0Z" fill="#bad7bc"/>
+    <path d="M0 380 Q130 338 360 383 T780 370 T1120 380 V430 H0Z" fill="#ba8261" opacity=".22"/>
+    <g opacity=".5" fill="white"><ellipse cx="146" cy="99" rx="62" ry="14"/><ellipse cx="218" cy="90" rx="42" ry="12"/></g>
+<path d="M370 349 V243 Q370 185 440 185 Q521 185 521 255 V349" fill="#eac7a2"/>
+<circle cx="446" cy="174" r="69" fill="#eac7a2"/>
+<path d="M388 141 L379 89 L423 120 M480 122 L515 86 L501 148" fill="#eac7a2" stroke="#dba979" stroke-width="8"/>
+<circle cx="420" cy="169" r="6" fill="#42332a"/>
+<circle cx="473" cy="169" r="6" fill="#42332a"/>
+<path d="M439 188 L451 188 L445 196Z" fill="#a9656b"/>
+<path d="M613 351 V254 Q613 194 690 194 Q760 194 760 254 V351" fill="#b4b8b0"/>
+<circle cx="684" cy="175" r="75" fill="#b4b8b0"/>
+<path d="M610 134 L574 107 L592 206 M757 134 L797 103 L780 205" fill="#aaa79e"/>
+<circle cx="657" cy="164" r="7" fill="#42332a"/>
+<circle cx="713" cy="164" r="7" fill="#42332a"/>
+<ellipse cx="686" cy="199" rx="16" ry="10" fill="#42332a"/>
+</svg>

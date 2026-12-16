@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-label="Моя семья">
+    <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#f9ebdf"/><stop offset="1" stop-color="#eed2b9"/></linearGradient></defs>
+    <rect width="1120" height="430" rx="22" fill="url(#b)"/>
+    <circle cx="980" cy="92" r="46" fill="#f8cf76" opacity=".8"/>
+    <path d="M0 350 Q170 280 350 340 T720 340 T1120 325 V430 H0Z" fill="#bad7bc"/>
+    <path d="M0 380 Q130 338 360 383 T780 370 T1120 380 V430 H0Z" fill="#a86b51" opacity=".22"/>
+    <g opacity=".5" fill="white"><ellipse cx="146" cy="99" rx="62" ry="14"/><ellipse cx="218" cy="90" rx="42" ry="12"/></g>
+<path d="M275 360 Q290 220 425 220 Q552 230 571 360Z" fill="#648c79"/>
+<circle cx="421" cy="174" r="68" fill="#e8b38b"/>
+<path d="M555 360 Q555 235 676 235 Q800 235 812 360Z" fill="#d9a265"/>
+<circle cx="676" cy="193" r="59" fill="#d9a47f"/>
+<path d="M635 400 Q635 280 748 280 Q846 280 858 400" fill="#7c9ecc"/>
+<circle cx="747" cy="267" r="40" fill="#eac49a"/>
+</svg>

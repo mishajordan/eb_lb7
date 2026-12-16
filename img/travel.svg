@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430" role="img" aria-label="Путешествия">
+    <defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#e5f2fc"/><stop offset="1" stop-color="#bcdcdf"/></linearGradient></defs>
+    <rect width="1120" height="430" rx="22" fill="url(#b)"/>
+    <circle cx="980" cy="92" r="46" fill="#f8cf76" opacity=".8"/>
+    <path d="M0 350 Q170 280 350 340 T720 340 T1120 325 V430 H0Z" fill="#bad7bc"/>
+    <path d="M0 380 Q130 338 360 383 T780 370 T1120 380 V430 H0Z" fill="#699cab" opacity=".22"/>
+    <g opacity=".5" fill="white"><ellipse cx="146" cy="99" rx="62" ry="14"/><ellipse cx="218" cy="90" rx="42" ry="12"/></g>
+<path d="M90 350 L357 100 L595 350Z" fill="#9daeba"/>
+<path d="M280 187 L357 100 L437 189 L386 172 L352 199 L321 174Z" fill="#f7f9f6"/>
+<path d="M420 350 L737 64 L1045 350Z" fill="#7f9ba9"/>
+<path d="M668 130 L737 64 L810 134 L757 115 L729 147 L705 112Z" fill="#fff"/>
+<path d="M0 354 Q130 333 256 360 T600 352 T1120 356 V430 H0Z" fill="#78aeaa"/>
+</svg>
