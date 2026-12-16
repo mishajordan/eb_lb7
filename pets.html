@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Лабораторная работа №5: JavaScript. Раздел Любимые животные." name="description"/>
+<title>Любимые животные — Моя домашняя страница / JavaScript</title>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
+    /* Global (embedded in document) stylesheet: tags, ID, class and pseudo-class */
+      h2 { text-wrap: balance; }
+      p { letter-spacing: .003em; }
+      img { object-fit: cover; }
+      #page-title { scroll-margin-top: 16px; }
+      .content-main a:focus-visible { outline: 3px solid #9fd5b0; border-radius: 2px; }
+      .content-main a:hover { text-decoration-thickness: 2px; }
+  </style>
+<!-- Lab 4: linked CSS, global <style> and inline style demonstrations. -->
+<script defer="" src="js/site.js"></script></head>
+<body id="top">
+<div class="site-shell">
+<header class="site-header">
+<div>
+<div class="brand-row">
+<span aria-hidden="true" class="brand-emblem">❁</span>
+<div>
+<p class="header-eyebrow">ЛАБОРАТОРНАЯ РАБОТА №5 • JavaScript</p>
+<h1>Моя домашняя страница</h1>
+</div>
+</div>
+<p class="header-description">Личный сайт: ХТМЛ, ЦСС и интерактивный JavaScript</p>
+</div>
+<span class="header-tag">9 страниц · HTML5</span>
+</header>
+<nav aria-label="Основная навигация" class="top-nav"><span aria-hidden="true" class="nav-hover-arrow">▼</span>
+<ul class="nav-menu"><li><a href="index.html">Главная</a></li>
+<li><a href="family.html">Моя семья</a></li>
+<li><a href="friends.html">Друзья</a></li>
+<li><a href="study.html">Учёба</a></li>
+<li><a href="hobby.html">Хобби</a></li>
+<li><a aria-current="page" href="pets.html">Любимые животные</a></li>
+<li><a href="travel.html">Путешествия</a></li><li><a href="html5.html">ЛР №7: HTML5</a></li></ul>
+</nav>
+<p class="breadcrumb"><a href="index.html">Главная</a> / Любимые животные</p>
+<div class="content-grid">
+<main class="content-main">
+<h2 id="page-title">Любимые животные</h2>
+<figure class="hero-media"><img alt="Авторская иллюстрация раздела Любимые животные" class="hero-illustration" loading="eager" src="img/pets.svg"/></figure>
+<p>В этом разделе можно рассказать о <strong>любимых животных</strong> или о питомцах, которых
+хотелось бы завести. Данные приведены <em>в учебных целях</em> и не означают, что у владельца есть питомец.</p>
+<h3>Какие животные мне интересны</h3>
+<ul><li><strong>Кошки</strong> — любопытные и самостоятельные;</li>
+<li><strong>Собаки</strong> — любят активность и общение;</li>
+<li><strong>Птицы</strong> — удивляют разнообразием голосов и повадок.</li></ul>
+<h3>Что нужно питомцу</h3>
+<div class="table-scroll"><table class="data-table">
+<tr><th>Забота</th><th>Пример действия</th></tr>
+<tr><td>Питание</td><td>Корм, подходящий конкретному животному</td></tr>
+<tr><td>Здоровье</td><td>Профилактические осмотры у ветеринара</td></tr>
+<tr><td>Комфорт</td><td>Безопасное место для отдыха и движения</td></tr>
+</table></div>
+<p>Вернуться к <a href="index.html#sections">списку разделов главной страницы</a>.</p>
+<hr/>
+<p><small><strong>Навигация:</strong> <a href="index.html">на главную</a> · <a href="#top">к началу страницы</a> (закладка)</small></p>
+</main>
+<aside aria-label="Боковая панель" class="sidebar">
+<section class="side-card">
+<span class="side-kicker">Демонстрация CSS</span>
+<h3>Меню из 4 уровней</h3>
+<ul class="menu-level-1">
+<li><a href="index.html">Главная</a>
+<ul class="menu-level-2">
+<li><a href="study.html">Учёба</a>
+<ul class="menu-level-3">
+<li><a href="study.html#html-example">Материалы по HTML</a>
+<ul class="menu-level-4">
+<li><a href="study.html#html-example">Пример кода</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+<section class="side-card side-note">
+<span class="side-kicker">Как это сделано</span>
+<h3>Три эффекта JavaScript</h3>
+<p>Стрелочка над меню, выбор изображения и увеличение при наведении.</p>
+</section>
+</aside>
+</div>
+<footer class="site-footer">Учебный проект • HTML + CSS + JavaScript • Лабораторная работа №5</footer>
+</div>
+</body>
+</html>

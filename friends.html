@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Лабораторная работа №5: JavaScript. Раздел Друзья." name="description"/>
+<title>Друзья — Моя домашняя страница / JavaScript</title>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
+    /* Global (embedded in document) stylesheet: tags, ID, class and pseudo-class */
+      h2 { text-wrap: balance; }
+      p { letter-spacing: .003em; }
+      img { object-fit: cover; }
+      #page-title { scroll-margin-top: 16px; }
+      .content-main a:focus-visible { outline: 3px solid #9fd5b0; border-radius: 2px; }
+      .content-main a:hover { text-decoration-thickness: 2px; }
+  </style>
+<!-- Lab 4: linked CSS, global <style> and inline style demonstrations. -->
+<script defer="" src="js/site.js"></script></head>
+<body id="top">
+<div class="site-shell">
+<header class="site-header">
+<div>
+<div class="brand-row">
+<span aria-hidden="true" class="brand-emblem">❁</span>
+<div>
+<p class="header-eyebrow">ЛАБОРАТОРНАЯ РАБОТА №5 • JavaScript</p>
+<h1>Моя домашняя страница</h1>
+</div>
+</div>
+<p class="header-description">Личный сайт: ХТМЛ, ЦСС и интерактивный JavaScript</p>
+</div>
+<span class="header-tag">9 страниц · HTML5</span>
+</header>
+<nav aria-label="Основная навигация" class="top-nav"><span aria-hidden="true" class="nav-hover-arrow">▼</span>
+<ul class="nav-menu"><li><a href="index.html">Главная</a></li>
+<li><a href="family.html">Моя семья</a></li>
+<li><a aria-current="page" href="friends.html">Друзья</a></li>
+<li><a href="study.html">Учёба</a></li>
+<li><a href="hobby.html">Хобби</a></li>
+<li><a href="pets.html">Любимые животные</a></li>
+<li><a href="travel.html">Путешествия</a></li><li><a href="html5.html">ЛР №7: HTML5</a></li></ul>
+</nav>
+<p class="breadcrumb"><a href="index.html">Главная</a> / Друзья</p>
+<div class="content-grid">
+<main class="content-main">
+<h2 id="page-title">Друзья</h2>
+<figure class="hero-media"><img alt="Авторская иллюстрация раздела Друзья" class="hero-illustration" loading="eager" src="img/friends.svg"/></figure>
+<p>Друзья помогают разделять интересы и получать новые впечатления. На этой странице собраны рассказы о совместных занятиях и планах на выходной.</p>
+<h3>Что мы любим делать</h3>
+<ul><li>Гулять в парке и по городу;</li><li>играть в настольные игры;</li><li>обсуждать книги и фильмы;</li><li>помогать друг другу с учёбой.</li></ul>
+<h3>Пример плана совместного выходного</h3>
+<!-- Таблица демонстрирует объединение ячеек colspan и rowspan. -->
+<div class="table-scroll"><table class="data-table">
+<tr><th colspan="3">План выходного дня (пример)</th></tr>
+<tr><th>Время</th><th>Мероприятие</th><th>Место</th></tr>
+<tr><td rowspan="2">День</td><td>Встреча и прогулка</td><td>Парк</td></tr>
+<tr><td>Обед</td><td>Кафе</td></tr>
+<tr><td>Вечер</td><td>Настольные игры</td><td>Дома</td></tr>
+</table></div>
+<p><small>В HTML-коде таблицы использованы атрибуты <code>colspan="3"</code> и <code>rowspan="2"</code>.</small></p>
+<p>Перейти к <a href="hobby.html">увлечениям</a>.</p>
+<hr/>
+<p><small><strong>Навигация:</strong> <a href="index.html">на главную</a> · <a href="#top">к началу страницы</a> (закладка)</small></p>
+</main>
+<aside aria-label="Боковая панель" class="sidebar">
+<section class="side-card">
+<span class="side-kicker">Демонстрация CSS</span>
+<h3>Меню из 4 уровней</h3>
+<ul class="menu-level-1">
+<li><a href="index.html">Главная</a>
+<ul class="menu-level-2">
+<li><a href="study.html">Учёба</a>
+<ul class="menu-level-3">
+<li><a href="study.html#html-example">Материалы по HTML</a>
+<ul class="menu-level-4">
+<li><a href="study.html#html-example">Пример кода</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+<section class="side-card side-note">
+<span class="side-kicker">Как это сделано</span>
+<h3>Три эффекта JavaScript</h3>
+<p>Стрелочка над меню, выбор изображения и увеличение при наведении.</p>
+</section>
+</aside>
+</div>
+<footer class="site-footer">Учебный проект • HTML + CSS + JavaScript • Лабораторная работа №5</footer>
+</div>
+</body>
+</html>

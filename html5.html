@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Практическая работа по HTML5: семантическая разметка, CSS Flexbox, формы, Canvas и Web Storage.">
+  <title>HTML5 — Моя домашняя страница · Лабораторная №7</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/html5.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/html5.js"></script>
+</head>
+<body id="top" class="h5">
+<div class="site-shell">
+  <header class="site-header h5-header">
+    <div class="brand-row">
+      <span class="brand-emblem" aria-hidden="true">✳</span>
+      <div>
+        <p class="header-eyebrow">ЛАБОРАТОРНАЯ РАБОТА №7 • HTML5</p>
+        <h1>Моя домашняя страница</h1>
+        <p class="header-description">Семантическая разметка · CSS Flexbox · JavaScript</p>
+      </div>
+    </div>
+    <span class="header-tag">Демонстрация HTML5</span>
+  </header>
+  <nav class="top-nav" aria-label="Навигация по учебному сайту">
+    <span class="nav-hover-arrow" aria-hidden="true">▼</span>
+    <ul class="nav-menu">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="family.html">Моя семья</a></li>
+      <li><a href="friends.html">Друзья</a></li>
+      <li><a href="study.html">Учёба</a></li>
+      <li><a href="hobby.html">Хобби</a></li>
+      <li><a href="pets.html">Животные</a></li>
+      <li><a href="travel.html">Путешествия</a></li>
+      <li><a href="buttons.html">ЛР №6: кнопки</a></li>
+      <li><a href="html5.html" aria-current="page">ЛР №7: HTML5</a></li>
+    </ul>
+  </nav>
+  <p class="breadcrumb"><a href="index.html">Главная</a> / Лабораторная №7</p>
+
+  <div class="h5-layout" id="main-layout">
+    <main class="h5-main" id="main-content">
+      <section class="h5-hero" aria-labelledby="h5-hero-title">
+        <div class="h5-hero-copy">
+          <span class="h5-overline">HTML5 / ПРАКТИЧЕСКИЙ ПРОЕКТ</span>
+          <h2 id="h5-hero-title">Страницы, которые <em>работают</em></h2>
+          <p>В этой версии сайта используются современные теги HTML5, гибкая блочная модель Flexbox и интерактивные элементы на JavaScript.</p>
+          <a class="h5-primary-link" href="#html5-form">Попробовать интерактивность <span aria-hidden="true">↗</span></a>
+          <div class="h5-hero-metrics"><span><strong>03</strong> блока возможностей</span><span><strong>04</strong> шага в чек-листе</span></div>
+        </div>
+        <figure class="h5-canvas-figure" id="canvas-demo">
+          <canvas id="hero-canvas" width="580" height="360" role="img" aria-label="Декоративная иллюстрация современного сайта, нарисованная через HTML5 Canvas">Ваш браузер не поддерживает Canvas.</canvas>
+          <figcaption>Иллюстрация создана тегом <code>&lt;canvas&gt;</code> и JavaScript.</figcaption>
+          <button type="button" id="palette-switch" class="h5-small-button" aria-pressed="false">Сменить палитру</button>
+        </figure>
+      </section>
+
+      <section class="h5-panel" id="semantic" aria-labelledby="semantic-title">
+        <div class="h5-section-heading"><span class="h5-num">01 / СТРУКТУРА</span><h2 id="semantic-title">Семантические элементы HTML5</h2><p>Теги описывают назначение содержимого, а не только его внешний вид.</p></div>
+        <div class="h5-semantic-grid">
+          <article class="h5-semantic-card"><span class="h5-card-icon">⌗</span><h3><code>&lt;header&gt;</code> и <code>&lt;nav&gt;</code></h3><p>Шапка сайта и меню с ссылками на разделы.</p></article>
+          <article class="h5-semantic-card"><span class="h5-card-icon">▣</span><h3><code>&lt;main&gt;</code> и <code>&lt;article&gt;</code></h3><p>Основное содержимое и самостоятельные смысловые блоки.</p></article>
+          <article class="h5-semantic-card"><span class="h5-card-icon">☷</span><h3><code>&lt;aside&gt;</code> и <code>&lt;footer&gt;</code></h3><p>Дополнительная информация и подвал страницы.</p></article>
+        </div>
+        <p class="h5-inline-note">Пример других элементов: <mark>важный текст</mark>, <time datetime="2026-11-06">6 ноября 2026 года</time>, <abbr title="HyperText Markup Language">HTML</abbr> и <code>&lt;figure&gt;</code>.</p>
+      </section>
+
+      <section class="h5-panel" id="flexbox" aria-labelledby="flexbox-title">
+        <div class="h5-section-heading"><span class="h5-num">02 / ВЁРСТКА</span><h2 id="flexbox-title">Гибкая модель Flexbox</h2><p>Три карточки перестраиваются при изменении ширины окна браузера.</p></div>
+        <div class="h5-flex-demo">
+          <article class="h5-flex-card"><span class="h5-flex-emoji" aria-hidden="true">✎</span><span class="h5-flex-tag">Разметка</span><h3>HTML5</h3><p>Организует данные на странице.</p></article>
+          <article class="h5-flex-card"><span class="h5-flex-emoji" aria-hidden="true">◈</span><span class="h5-flex-tag">Оформление</span><h3>CSS3</h3><p>Отвечает за цвет и расположение.</p></article>
+          <article class="h5-flex-card"><span class="h5-flex-emoji" aria-hidden="true">⚡</span><span class="h5-flex-tag">Интерактивность</span><h3>JavaScript</h3><p>Реагирует на действия пользователя.</p></article>
+        </div>
+        <div class="h5-flex-code"><span>CSS-код:</span> <code>display: flex; flex-wrap: wrap; gap: 16px;</code></div>
+      </section>
+
+      <section class="h5-panel" id="html5-form" aria-labelledby="form-title">
+        <div class="h5-section-heading"><span class="h5-num">03 / ИНТЕРАКТИВНОСТЬ</span><h2 id="form-title">Мой учебный план</h2><p>Форма HTML5, индикатор <code>&lt;progress&gt;</code> и сохранение отметок через Web Storage.</p></div>
+        <div class="h5-progress-header"><label for="plan-progress">План выполнен</label><output id="progress-output" for="plan-progress">0 из 4</output></div>
+        <progress id="plan-progress" max="4" value="0">0 из 4</progress>
+        <div class="h5-checklist" role="group" aria-label="Чек-лист освоения HTML5">
+          <label class="h5-check-item"><input type="checkbox" data-check="semantic"><span>Разобраться с семантическими тегами</span></label>
+          <label class="h5-check-item"><input type="checkbox" data-check="flex"><span>Проверить Flexbox на разных экранах</span></label>
+          <label class="h5-check-item"><input type="checkbox" data-check="form"><span>Отправить HTML5-форму</span></label>
+          <label class="h5-check-item"><input type="checkbox" data-check="canvas"><span>Проверить рисунок Canvas</span></label>
+        </div>
+        <div class="h5-divider"></div>
+        <h3>Добавить задачу</h3>
+        <form class="h5-form" id="task-form">
+          <div class="h5-field"><label for="task-title">Задача</label><input name="task" id="task-title" type="text" required minlength="3" maxlength="70" list="task-hints" placeholder="Например, изучить новые теги"><datalist id="task-hints"><option value="Подготовить скриншоты"><option value="Проверить сайт на телефоне"><option value="Повторить HTML5 API"></datalist></div>
+          <div class="h5-field"><label for="task-date">Дата</label><input name="date" id="task-date" type="date" required></div>
+          <button type="submit" class="h5-submit">Добавить <span aria-hidden="true">+</span></button>
+        </form>
+        <p class="h5-result" id="form-result" role="status" aria-live="polite">Введите задачу и выберите дату.</p>
+        <ul class="h5-added-list" id="added-tasks" aria-label="Добавленные задачи"></ul>
+        <button class="h5-reset" id="reset-demo" type="button">Сбросить демонстрацию</button>
+      </section>
+
+      <section class="h5-panel h5-faq" id="additional" aria-labelledby="additional-title">
+        <div class="h5-section-heading"><span class="h5-num">04 / ДОПОЛНИТЕЛЬНО</span><h2 id="additional-title">Ещё два элемента HTML5</h2></div>
+        <details><summary>Как устроен раскрывающийся блок <code>&lt;details&gt;</code>?</summary><p>Браузер сам открывает и закрывает содержимое после нажатия на <code>&lt;summary&gt;</code>. Дополнительный JavaScript для этого не нужен.</p></details>
+        <details><summary>Какие HTML5 API используются на странице?</summary><p><strong>Canvas API</strong> рисует графику; <strong>Web Storage API</strong> хранит отметки в браузере; <strong>Constraint Validation API</strong> проверяет обязательные поля формы.</p></details>
+      </section>
+    </main>
+
+    <aside class="h5-aside" aria-label="Навигация по демонстрации HTML5">
+      <div class="h5-aside-card"><span class="h5-overline">СОДЕРЖАНИЕ</span><h2>В этой работе</h2>
+        <a href="#semantic"><span>01</span> Семантика</a>
+        <a href="#flexbox"><span>02</span> Flexbox</a>
+        <a href="#html5-form"><span>03</span> Форма и прогресс</a>
+        <a href="#additional"><span>04</span> Дополнительно</a>
+      </div>
+      <div class="h5-aside-tip"><span>HTML5</span><strong>Работает без сервера</strong><p>Откройте файл <code>html5.html</code> в браузере. Все стили и скрипты находятся в папке проекта.</p></div>
+      <div class="h5-aside-back"><a href="index.html">← Вернуться на главную</a></div>
+    </aside>
+  </div>
+  <footer class="site-footer h5-footer">Учебный проект · Лабораторная №7 · <a href="#top">Наверх ↑</a></footer>
+</div>
+</body>
+</html>

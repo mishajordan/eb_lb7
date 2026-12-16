@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Лабораторная работа №5: JavaScript. Раздел Путешествия." name="description"/>
+<title>Путешествия — Моя домашняя страница / JavaScript</title>
+<link href="css/style.css" rel="stylesheet"/>
+<style>
+    /* Global (embedded in document) stylesheet: tags, ID, class and pseudo-class */
+      h2 { text-wrap: balance; }
+      p { letter-spacing: .003em; }
+      img { object-fit: cover; }
+      #page-title { scroll-margin-top: 16px; }
+      .content-main a:focus-visible { outline: 3px solid #9fd5b0; border-radius: 2px; }
+      .content-main a:hover { text-decoration-thickness: 2px; }
+  </style>
+<!-- Lab 4: linked CSS, global <style> and inline style demonstrations. -->
+<script defer="" src="js/site.js"></script></head>
+<body id="top">
+<div class="site-shell">
+<header class="site-header">
+<div>
+<div class="brand-row">
+<span aria-hidden="true" class="brand-emblem">❁</span>
+<div>
+<p class="header-eyebrow">ЛАБОРАТОРНАЯ РАБОТА №5 • JavaScript</p>
+<h1>Моя домашняя страница</h1>
+</div>
+</div>
+<p class="header-description">Личный сайт: ХТМЛ, ЦСС и интерактивный JavaScript</p>
+</div>
+<span class="header-tag">9 страниц · HTML5</span>
+</header>
+<nav aria-label="Основная навигация" class="top-nav"><span aria-hidden="true" class="nav-hover-arrow">▼</span>
+<ul class="nav-menu"><li><a href="index.html">Главная</a></li>
+<li><a href="family.html">Моя семья</a></li>
+<li><a href="friends.html">Друзья</a></li>
+<li><a href="study.html">Учёба</a></li>
+<li><a href="hobby.html">Хобби</a></li>
+<li><a href="pets.html">Любимые животные</a></li>
+<li><a aria-current="page" href="travel.html">Путешествия</a></li><li><a href="html5.html">ЛР №7: HTML5</a></li></ul>
+</nav>
+<p class="breadcrumb"><a href="index.html">Главная</a> / Путешествия</p>
+<div class="content-grid">
+<main class="content-main">
+<h2 id="page-title">Путешествия</h2>
+<figure class="hero-media"><img alt="Авторская иллюстрация раздела Путешествия" class="hero-illustration" loading="eager" src="img/travel.svg"/></figure>
+<p>Путешествия позволяют открывать новые города, знакомиться с природой и культурой.
+Ниже приведён <strong>пример</strong> списка направлений, который можно заменить своим.</p>
+<h3>Куда хотелось бы съездить</h3>
+<ol><li>В горы — посмотреть на природные ландшафты.</li>
+<li>К озеру — отдохнуть у воды и сделать фотографии.</li>
+<li>В исторический город — увидеть архитектуру и музеи.</li></ol>
+<h3>План небольшой поездки</h3>
+<div class="table-scroll"><table class="data-table">
+<tr><th>День</th><th>Задача</th><th>Результат</th></tr>
+<tr><td>1</td><td>Выбрать маршрут</td><td>Черновик плана</td></tr>
+<tr><td>2</td><td>Изучить достопримечательности</td><td>Список интересных мест</td></tr>
+<tr><td>3</td><td>Подготовить вещи</td><td>Список необходимого</td></tr>
+</table></div>
+<h3 id="video">Видеофрагмент</h3>
+<!-- Локальное MP4: работает и без подключения к интернету. -->
+<p>Небольшая оригинальная анимация горного пейзажа — демонстрация тега <code>&lt;video&gt;</code>.</p>
+<video class="media-item" controls="" poster="img/travel.svg" preload="metadata">
+<source src="media/travel_demo.mp4" type="video/mp4"/>
+    Браузер не поддерживает видео HTML5.
+</video>
+<p><small>Файл видео находится в папке <code>media</code> и открывается без интернета.</small></p>
+<p>Интересный внешний ресурс: <a href="https://www.rgo.ru/" rel="noopener noreferrer" target="_blank">Русское географическое общество</a>.</p>
+<p><a href="#top">Вернуться наверх (внутренняя закладка)</a>.</p>
+<hr/>
+<p><small><strong>Навигация:</strong> <a href="index.html">на главную</a> · <a href="#top">к началу страницы</a> (закладка)</small></p>
+</main>
+<aside aria-label="Боковая панель" class="sidebar">
+<section class="side-card">
+<span class="side-kicker">Демонстрация CSS</span>
+<h3>Меню из 4 уровней</h3>
+<ul class="menu-level-1">
+<li><a href="index.html">Главная</a>
+<ul class="menu-level-2">
+<li><a href="study.html">Учёба</a>
+<ul class="menu-level-3">
+<li><a href="study.html#html-example">Материалы по HTML</a>
+<ul class="menu-level-4">
+<li><a href="study.html#html-example">Пример кода</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+<section class="side-card side-note">
+<span class="side-kicker">Как это сделано</span>
+<h3>Три эффекта JavaScript</h3>
+<p>Стрелочка над меню, выбор изображения и увеличение при наведении.</p>
+</section>
+</aside>
+</div>
+<footer class="site-footer">Учебный проект • HTML + CSS + JavaScript • Лабораторная работа №5</footer>
+</div>
+</body>
+</html>

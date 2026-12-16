@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Лабораторная работа №6: четыре типа HTML-кнопок, включая таблицу из четырёх ячеек." name="description"/>
+<title>Лабораторная №6 — HTML-кнопки</title>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/buttons.css" rel="stylesheet"/>
+<script defer="" src="js/site.js"></script>
+<script defer="" src="js/buttons.js"></script>
+</head>
+<body id="top">
+<div class="site-shell">
+<header class="site-header">
+<div>
+<div class="brand-row"><span aria-hidden="true" class="brand-emblem">❁</span><div>
+<p class="header-eyebrow">ЛАБОРАТОРНАЯ РАБОТА №6 • HTML</p>
+<h1>Моя домашняя страница</h1>
+</div></div>
+<p class="header-description">Подготовка графических и текстовых материалов для веб-страниц</p>
+</div>
+<span class="header-tag">4 вида кнопок / 1 страница</span>
+</header>
+<nav aria-label="Навигация" class="top-nav"><span aria-hidden="true" class="nav-hover-arrow">▼</span>
+<ul class="nav-menu">
+<li><a href="index.html">Главная</a></li>
+<li><a href="family.html">Моя семья</a></li>
+<li><a href="friends.html">Друзья</a></li>
+<li><a href="study.html">Учёба</a></li>
+<li><a href="hobby.html">Хобби</a></li>
+<li><a href="pets.html">Животные</a></li>
+<li><a href="travel.html">Путешествия</a></li>
+<li><a aria-current="page" href="buttons.html">ЛР №6: кнопки</a></li>
+<li><a href="html5.html">ЛР №7: HTML5</a></li></ul>
+</nav>
+<p class="breadcrumb"><a href="index.html">Главная</a> / Лабораторная №6</p>
+<div class="content-grid">
+<main class="content-main lab6-main">
+<div class="lab6-title"><span class="section-kicker">Практическое задание</span><h2 id="page-title">Четыре варианта HTML-кнопок</h2>
+<p>Ниже показаны обычная кнопка, кнопка с изображением, кнопка с изображением и текстом, а также кнопка с разноцветной таблицей 2 × 2 и горизонтальной линией.</p>
+</div>
+<!-- Лабораторная №6: последовательно демонстрируются четыре варианта элемента button -->
+<section aria-label="Примеры HTML-кнопок" class="buttons-grid">
+<article class="button-demo" id="example-1">
+<div class="demo-heading"><span class="demo-index">01</span><div><h3>Кнопка с текстом</h3><p>Внутри элемента находится обычная надпись.</p></div></div>
+<div class="button-stage"><button class="lab-btn lab-btn-text" data-button-name="текстовую кнопку" type="button">Обычная кнопка</button></div>
+<details class="code-details"><summary>Показать HTML-код</summary><pre><code>&lt;button type="button" class="lab-btn lab-btn-text"&gt;Обычная кнопка&lt;/button&gt;</code></pre></details>
+</article>
+<article class="button-demo" id="example-2">
+<div class="demo-heading"><span class="demo-index">02</span><div><h3>Кнопка с рисунком</h3><p>Изображение находится непосредственно внутри тега button.</p></div></div>
+<div class="button-stage"><button aria-label="Кнопка с изображением животных" class="lab-btn lab-btn-image" data-button-name="кнопку с изображением" type="button"><img alt="Любимые животные" height="92" src="img/pets.svg" width="230"/></button></div>
+<details class="code-details"><summary>Показать HTML-код</summary><pre><code>&lt;button type="button" class="lab-btn lab-btn-image" aria-label="Животные"&gt;
+  &lt;img src="img/pets.svg" alt="Любимые животные" width="230" height="92"&gt;
+&lt;/button&gt;</code></pre></details>
+</article>
+<article class="button-demo" id="example-3">
+<div class="demo-heading"><span class="demo-index">03</span><div><h3>Кнопка с текстом и рисунком</h3><p>Надпись и иллюстрация объединены в одном элементе.</p></div></div>
+<div class="button-stage"><button class="lab-btn lab-btn-combined" data-button-name="кнопку с изображением и текстом" type="button"><img alt="" height="78" src="img/hobby.svg" width="145"/><span>Моё хобби</span></button></div>
+<details class="code-details"><summary>Показать HTML-код</summary><pre><code>&lt;button type="button" class="lab-btn lab-btn-combined"&gt;
+  &lt;img src="img/hobby.svg" alt="" width="145" height="78"&gt;
+  &lt;span&gt;Моё хобби&lt;/span&gt;
+&lt;/button&gt;</code></pre></details>
+</article>
+<article class="button-demo" id="example-4">
+<div class="demo-heading"><span class="demo-index">04</span><div><h3>Кнопка с таблицей 2 × 2</h3><p>Четыре разноцветные ячейки и горизонтальная линия.</p></div></div>
+<div class="button-stage"><button aria-label="Кнопка с таблицей сезонов два на два" class="lab-btn lab-btn-table" data-button-name="кнопку с таблицей" type="button"><span class="table-button-title">Времена года</span><hr class="table-rule"/><table class="seasons-table"><tbody><tr><td class="cell-spring">Весна</td><td class="cell-summer">Лето</td></tr><tr><td class="cell-autumn">Осень</td><td class="cell-winter">Зима</td></tr></tbody></table></button></div>
+<details class="code-details"><summary>Показать HTML-код</summary><pre><code>&lt;button type="button" class="lab-btn lab-btn-table" aria-label="Кнопка с таблицей"&gt;
+  &lt;span&gt;Времена года&lt;/span&gt;
+  &lt;hr&gt;
+  &lt;table&gt;
+    &lt;tr&gt;&lt;td class="cell-spring"&gt;Весна&lt;/td&gt;&lt;td class="cell-summer"&gt;Лето&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td class="cell-autumn"&gt;Осень&lt;/td&gt;&lt;td class="cell-winter"&gt;Зима&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/button&gt;</code></pre></details>
+</article>
+</section>
+<div aria-live="polite" class="action-status" id="action-status" role="status"><span aria-hidden="true" class="status-dot"></span><span id="action-status-text">Нажмите на любую кнопку, чтобы проверить её работу.</span></div>
+<section class="lab6-note">
+<h3>Что показывает страница</h3>
+<p>Все примеры созданы тегом <code>&lt;button&gt;</code>, а содержимое кнопок — текстом, тегом <code>&lt;img&gt;</code> и HTML-таблицей <code>&lt;table&gt;</code>. Иллюстрации хранятся локально в папке <code>img</code>.</p>
+<p><small>В учебном примере с таблицей использована вложенная таблица внутри кнопки по буквальному условию методички. В реальных проектах обычно выбирают более строгую семантическую разметку.</small></p>
+<p><a href="#top">Вернуться к началу страницы ↑</a></p>
+</section>
+</main>
+<aside aria-label="Информация о работе" class="sidebar">
+<section class="side-card"><span class="side-kicker">Условие задания</span><h3>Четыре элемента</h3>
+<ol class="lab6-checklist"><li>Кнопка с текстом</li><li>Кнопка с изображением</li><li>Кнопка с текстом и изображением</li><li>Кнопка с таблицей 2 × 2</li></ol>
+</section>
+<section class="side-card side-note"><span class="side-kicker">Как проверить</span><h3>Нажмите на кнопки</h3><p>После нажатия меняется сообщение под карточками. С помощью ссылки «Показать HTML-код» можно изучить разметку каждого примера.</p></section>
+</aside>
+</div>
+<footer class="site-footer">Учебный проект • HTML-кнопки • Лабораторная работа №6</footer>
+</div>
+</body>
+</html>
